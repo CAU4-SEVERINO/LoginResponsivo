@@ -1,0 +1,72 @@
+/*breackpoints
+
+pequenas telas: até 600px
+smartphone: de 600px até 700px
+tablet: de 768px até 992px
+desktop: de 992px até 1200px
+grandes telas: superior 1200px
+
+*/
+
+/* breackpoints tablet */
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    body{
+        background-image: linear-gradient(to top, #be9f00,#f8ff30);
+    }
+    
+    #Login{
+        width: 90%;
+        
+    }
+
+    #imagem{
+        float: left;
+        width: 40%;
+        height: 100%;
+        border-radius: 20px 0px 0px 20px;
+        
+    }
+    
+    #formulario{
+        float: right;
+        width: 60%;
+    }
+
+    p{
+        font-size: 0.9em;
+    }
+}
+
+/* breackpoint para desktop e telas grandes */
+@media screen and (min-width: 992px){
+   
+    body{
+    background-image: linear-gradient(to top, #be9f00, #f8ff30);
+   }
+
+   #Login{
+        width: 950px;
+    }
+
+    #imagem{
+        float: left;
+        width: 50%;
+        height: 100%;
+        border-radius: 0px 20px 20px 0px;
+    }
+    
+    #formulario{
+        float: right;
+        width: 50%;
+    }
+
+    h1{
+        font-size: 2em;
+    }
+
+    p{
+        font-size: 1em;
+    }
+
+}
